@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hand Controlled Cube</title>
+    <style>
+        body { margin: 0; overflow: hidden; background: #111; }
+        #video-container { position: absolute; bottom: 20px; right: 20px; width: 200px; border: 2px solid white; z-index: 10; }
+        video { width: 100%; height: auto; transform: scaleX(-1); } /* Mirror for natural feel */
+    </style>
+</head>
+<body>
+    <div id="video-container">
+        <video id="webcam" autoplay playsinline></video>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
